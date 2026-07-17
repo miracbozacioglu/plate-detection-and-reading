@@ -1,0 +1,15 @@
+# --- Core app ---
+streamlit>=1.36            # st.navigation / st.Page multipage API
+
+# --- Computer vision / ML ---
+ultralytics>=8.3.0         # YOLO models (pulls in torch, torchvision)
+opencv-python-headless>=4.10.0   # server-safe OpenCV (no GUI/GTK deps)
+numpy>=1.26
+pillow>=10.0
+
+# NOTE on OpenCV:
+# ultralytics normally depends on the GUI build "opencv-python", which fails on
+# headless servers (Streamlit Cloud / HF Spaces) because it needs libGL.
+# Listing "opencv-python-headless" here makes pip install the headless build,
+# which provides the same "cv2" module your code imports. Do NOT also add
+# "opencv-python" — having both installed causes conflicts.

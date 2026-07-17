@@ -1,0 +1,53 @@
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# ---------------------------------------------------------------------------
+# Logs & temp
+# ---------------------------------------------------------------------------
+*.log
+*.tmp
+*.bak
+runs/                 # ultralytics training/inference output
+.cache/
+
+# ---------------------------------------------------------------------------
+# IDE / OS
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------------------------------------
+# Streamlit
+# ---------------------------------------------------------------------------
+.streamlit/secrets.toml
+
+# ---------------------------------------------------------------------------
+# Model weights (.pt)
+# ---------------------------------------------------------------------------
+# By default we IGNORE large weight files. IMPORTANT: if you ignore your .pt
+# files, the deployed app on Streamlit Cloud / HF Spaces will NOT find them and
+# will crash. Your current models are only ~6 MB each, which is well under
+# GitHub's 100 MB limit, so committing them is the simplest, safest choice.
+#
+# Choose ONE strategy:
+#   (A) Commit the models  -> keep the two "!" un-ignore lines below.
+#   (B) Ignore + download at runtime / use Git LFS -> delete the "!" lines.
+#
+*.pt
+!detection_app/models/tespit_best.pt
+!reading_app/models/okuma_best.pt
