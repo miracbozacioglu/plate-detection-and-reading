@@ -172,8 +172,6 @@ Uygulama <kbd>http://localhost:8501</kbd> adresinde açılır.
 
 <hr>
 
-## 📄 Lisans
-
 
 
 <div align="center">
