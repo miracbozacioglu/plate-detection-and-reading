@@ -54,18 +54,6 @@ Her iki araç da tek bir çok sayfalı (multipage) Streamlit arayüzünün ve ke
 
 <hr>
 
-## 📑 İçindekiler
-
-<p>
-  <a href="#%EF%B8%8F-ekran-g%C3%B6r%C3%BCnt%C3%BCs%C3%BC">Ekran Görüntüsü</a> &nbsp;•&nbsp;
-  <a href="#-proje-yap%C4%B1s%C4%B1">Proje Yapısı</a> &nbsp;•&nbsp;
-  <a href="#-ba%C5%9Flang%C4%B1%C3%A7-yerel-kurulum">Başlangıç</a> &nbsp;•&nbsp;
-  <a href="#%EF%B8%8F-yay%C4%B1nlama-deployment">Yayınlama</a> &nbsp;•&nbsp;
-  <a href="#%EF%B8%8F-teknoloji-y%C4%B1%C4%9F%C4%B1n%C4%B1">Teknolojiler</a> &nbsp;•&nbsp;
-  <a href="#-lisans">Lisans</a>
-</p>
-
-<hr>
 
 ## 📁 Proje Yapısı
 
@@ -186,10 +174,8 @@ Uygulama <kbd>http://localhost:8501</kbd> adresinde açılır.
 
 ## 📄 Lisans
 
-<p align="center">
-<b>MIT Lisansı</b> altında dağıtılmaktadır. Ayrıntılar için <code>LICENSE</code> dosyasına bakın.
-</p>
+
 
 <div align="center">
-<sub>Streamlit &amp; YOLO ile ❤️ kullanılarak geliştirildi</sub>
+<sub>Streamlit &amp; YOLO ile  kullanılarak geliştirildi</sub>
 </div>
