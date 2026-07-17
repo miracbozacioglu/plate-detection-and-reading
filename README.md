@@ -53,20 +53,7 @@ Both tools run <a href="https://github.com/ultralytics/ultralytics">Ultralytics 
   <a href="#-license">License</a>
 </p>
 
-<hr>
 
-## 🖼️ Demo
-
-<div align="center">
-
-<em>Upload a <code>.jpg</code>, <code>.jpeg</code>, or <code>.png</code> and get the annotated result.<br>Switch between the two tools using the sidebar.</em>
-
-<br><br>
-
-<!-- 👇 Replace with a real screenshot / GIF once deployed -->
-<img src="https://via.placeholder.com/720x360.png?text=Add+a+screenshot+or+GIF+here" alt="App demo" width="720">
-
-</div>
 
 <hr>
 
